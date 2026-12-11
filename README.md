@@ -10,6 +10,12 @@ If venue information is brought in from metadata to the expanded form incorrectl
 
 At the bottom of the form, just above the button to submit to MusicBrainz, there is also an option to copy the AJC release number to your clipboard. This can be used for adding the release to the [Aadam Jacobs Collection Release Series](https://musicbrainz.org/series/1d4cc25e-c941-4ef5-82e6-64601c96bce7).
 
+![Collapsed Toolbar](screenshots/Screenshot1.png)
+
+![Expanded 1](screenshots/Screenshot2.png)
+
+![Expanded 2](screenshots/Screenshot3.png)
+
 ## Development
 
 After weeks of manually inputting Aadam Jacobs Collection performances into MusicBrainz, I discovered that there are userscripts to use metadata to automate some of the steps for importing releases. I am not a programmer, so this was developed with AI. 
