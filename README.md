@@ -1,5 +1,7 @@
 # Aadam Jacobs Collection – MusicBrainz Importer
 
+**[Install AJC Importer](https://raw.githubusercontent.com/misterdouglascounty/ajc-mb-importer/refs/heads/main/ajc_importer.user.js)**
+
 **Beta v0.2.1** | This is an unofficial userscript to import recordings from the Aadam Jacobs Collection on Archive.org to MusicBrainz, using the metadata and audio tags from Archive.org to prepare a release draft which can be reviewed before submitting to MusicBrainz.
 
 The function of this userscript is largely inspired by the community-developed userscript to import releases from Bandcamp, by murdos. A section is created on the Archive.org page below the audio player that allows the user to press a button to check if a MusicBrainz release already exists that links to the Archive.org page, and to add the release to MusicBrainz. When you click on the button to submit, the section will expand to review the metadata parsing before submitting to MusicBrainz. Once the data has been reviewed, you can click a button to submit to MusicBrainz, which will take you to the standard MusicBrainz release submission form, and the form will be pre-populated. You will need to search for the artist on the MB form, and look to see if there is already a release group for the live performance.
